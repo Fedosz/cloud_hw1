@@ -2,7 +2,7 @@
 
 Домашнее задание.
 
-Проект собирает витрину `mart\_city\_top\_products` по трём таблицам:
+Проект собирает витрину `mart_city_top_products` по трём таблицам:
 
 
 
@@ -18,7 +18,7 @@
 
 
 
-1. считается `revenue = qty \* price`
+1. считается `revenue = qty * price`
 
 2. данные объединяются через `join`
 
@@ -38,7 +38,7 @@
 
 ```text
 
-mart\_city\_top\_products/
+mart_city_top_products/
 
 ├── README.md
 
@@ -54,5 +54,5 @@ mart\_city\_top\_products/
 
 └── results/
 
-&#x20;   └── sample\_output.txt
+│   └── sample\_output.txt
 
